@@ -18,6 +18,8 @@
     rail.dispatchEvent(new CustomEvent("stopchange",{detail:id}));
   }
   function choose(button) {
+    const picker=button.parentElement;
+    picker.nextElementSibling.value=button.dataset.project;
     const previous=button.parentElement.querySelector('[aria-pressed="true"]');
     for(const option of button.parentElement.children){
       const selected=option===button;
@@ -33,18 +35,34 @@
     }
     changed();
   }
+  function showDetails(template){
+    sheet.replaceChildren(template.content.cloneNode(true));
+    sheet.querySelector("h3").id="sheet-title";
+    dialog.showModal();
+    dialog.scrollTop=0;
+  }
+  document.getElementById("employers").onclick=()=>showDetails(document.getElementById("directory"));
+  // Short screens use the same project list in a native picker, keeping the
+  // walkthrough and its controls together without a second scroll area.
+  for(const choices of document.querySelectorAll(".choices")){
+    const select=document.createElement("select");
+    select.className="compact";
+    select.setAttribute("aria-label",choices.getAttribute("aria-label"));
+    for(const button of choices.children){
+      const title=button.firstChild.textContent;
+      const label=choices.closest("#timeline") ? `${button.querySelector("small").textContent} · ${title}` : title;
+      select.add(new Option(label,button.dataset.project));
+    }
+    choices.after(select);
+    select.onchange=()=>choose(choices.children[select.selectedIndex]);
+  }
   for(const button of projects){
     const demo=document.getElementById(button.dataset.project);
     button.closest("section").querySelector(".preview").append(demo);
     demo.querySelector(".category").dataset.period=button.querySelector("small").textContent;
     button.setAttribute("aria-controls",demo.id);
     button.onclick=()=>choose(button);
-    demo.querySelector(".more").onclick=()=>{
-      sheet.replaceChildren(demo.querySelector("template").content.cloneNode(true));
-      sheet.querySelector("h3").id="sheet-title";
-      dialog.showModal();
-      dialog.scrollTop=0;
-    };
+    demo.querySelector(".more").onclick=()=>showDetails(demo.querySelector("template"));
   }
   for(const button of document.querySelectorAll(".choices button:first-child"))choose(button);
   dialog.addEventListener("click",e=>{
@@ -102,7 +120,10 @@
   const step=dir=>go((requested??active)+dir);
   function visit(hash,instant){
     const project=projects.find(b=>`#${b.dataset.project}`===hash);
-    if(project)choose(project);
+    if(project){
+      choose(project);
+      project.closest("section").scrollTop=0;
+    }
     const page=project?.closest("section")||sections.find(s=>`#${s.id}`===hash)||sections[0];
     go(sections.indexOf(page),instant);
   }
@@ -111,7 +132,9 @@
   document.addEventListener("click",e=>{
     const a=e.target.closest('a[href^="#"]');
     if(!a||e.ctrlKey||e.shiftKey||e.altKey||e.metaKey)return;
-    e.preventDefault();visit(a.hash,false);
+    e.preventDefault();
+    if(dialog.open)dialog.close();
+    visit(a.hash,false);
   });
   addEventListener("resize",()=>go(requested??active,true));
   addEventListener("hashchange",()=>visit(location.hash,true));

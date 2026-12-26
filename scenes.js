@@ -191,7 +191,7 @@
         button.disabled=stage.disabled=false;
         if(!$("#appeals").hidden && !$("#timeline").inert)animate(1400,p=>draw(p*1400,true),reset);
       } catch {
-        say("The illustration couldn’t load. Open “How it works” for the walkthrough.");
+        say("The illustration couldn’t load. Open “What I built” for the walkthrough.");
       }
     }
     button.disabled=stage.disabled=true;
@@ -291,6 +291,21 @@
       });
     };
   }
+  function walkthrough(id, labels){
+    const [button,say]=controls(id);
+    const stages=[...document.querySelectorAll(`#${id} .stages li`)];
+    const initial=button.textContent;
+    let step=-1;
+    button.onclick=()=>{
+      step=step===stages.length-1?-1:step+1;
+      stages.forEach((row,i)=>{
+        if(i===step)row.setAttribute("aria-current","step");
+        else row.removeAttribute("aria-current");
+      });
+      say(step<0?"Illustrated workflow · No live data":labels[step]);
+      button.textContent=step<0?initial:step===stages.length-1?"Reset":"Next step";
+    };
+  }
   function gallery(){
     const [finishButton,material]=controls("kitchen");
     const finishes=[["Oak","#c28b5e"],["Sage","#81a48b"],["Indigo","#4157a0"]];
@@ -330,5 +345,7 @@
       $(".computer span").textContent=on?"Desktop on · Tap to power off":"Tap to power on";
     };
   }
+  walkthrough("reporting",["UiPath collects the source reports.","PowerShell moves the files for processing.","SQL loads the results for the KPI dashboard."]);
+  walkthrough("eligibility",["Extract the rows needed for each lookup.","Run six portal checks in parallel.","Consolidate the results for billing."]);
   fleet();banking();appeals();audit();planner();release();gallery();
 })();

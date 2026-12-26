@@ -35,12 +35,23 @@ h1 span,h2 span{color:#2364ed}
 #portrait:active{cursor:grabbing}
 h2{font-size:clamp(38px,4vw,66px)}
 .choices{display:grid;margin-top:28px}
+.compact{display:none}
 .choices button{justify-content:space-between;gap:10px;font-size:clamp(17px,1.65vw,24px);font-weight:500;padding:17px 0;text-align:left;border-bottom:1px solid var(--rule);letter-spacing:-.035em}
 .choices small{color:var(--sub);font-weight:400;font-size:14px;letter-spacing:-.01em}
 .choices [aria-pressed=true]{color:var(--blue);border-color:var(--blue)}
 .choices [aria-pressed=true]:before{content:"";width:10px;height:10px;background:currentColor;box-shadow:3px -3px #91b7ff}
 .choices [aria-pressed=true] small{margin-left:auto}
 .choices button:hover{color:var(--blue)}
+#timeline .choices button{padding-block:clamp(8px,1.3dvh,14px)}
+#employers{display:inline-flex;align-items:center;gap:9px;color:var(--blue);min-height:44px;margin-top:12px;font-weight:500}
+#employers svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+.jobs h4{margin:16px 0 3px;padding-top:12px;border-top:1px solid var(--rule);letter-spacing:-.02em}
+.jobs a{display:block;padding:7px 0;color:var(--blue)}
+.jobs a:hover,#employers:hover{text-decoration:underline;text-underline-offset:4px}
+.stages{list-style:none;padding:0;margin:0}
+.stages li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 18px;border-bottom:1px solid var(--rule)}
+.stages small{color:var(--sub)}
+.stages [aria-current]{box-shadow:inset 3px 0 var(--blue);background:#e9f0ff;color:var(--blue)}
 .preview{overflow:clip;overflow-clip-margin:6px}
 .copy h2{font-size:clamp(30px,3vw,48px);margin:5px 0 9px}
 .copy br{display:none}
@@ -154,6 +165,9 @@ dialog p{color:var(--sub);margin-top:14px;line-height:1.55}
   .picker h2{font-size:29px}
   .choices{display:flex;flex-wrap:wrap;margin-top:8px;gap:7px}
   .choices button{border:1px solid var(--rule);padding:7px 10px;font-size:14px;min-height:36px;border-radius:6px}
+  #employers{min-height:34px;margin-top:5px;font-size:14px}
+  #timeline .choices button{padding:5px 9px;font-size:13px}
+  .stages li{padding:10px;font-size:14px}
   .choices button[aria-pressed=true]{border-color:var(--blue);background:#eef4ff}
   .choices small,.choices button:before{display:none}
   #timeline .category:before{content:attr(data-period) " · "}
@@ -252,6 +266,9 @@ dialog p{color:var(--sub);margin-top:14px;line-height:1.55}
   .ledger,.pipeline,.audit{font-size:13px}
   .computer{max-width:45dvh}
   .choices button{justify-content:flex-start}
+  #timeline .choices button{padding:5px 0}
+  #employers{font-size:13px;margin-top:3px}
+  .stages li{padding:7px;font-size:13px}
   .meadow{height:185px}
   .phone{zoom:.84}
   .pipeline,.audit,.conversation,.console{padding:9px}
@@ -273,5 +290,35 @@ dialog p{color:var(--sub);margin-top:14px;line-height:1.55}
   .pipeline li:before{margin-bottom:3px}
   .bar{margin:7px 0}
   .pipeline samp{min-height:1.5em}
+}
+@media(max-width:740px) and (min-height:501px){
+  #timeline .choices{display:none}
+  #timeline .compact{display:block;margin-top:10px;padding:9px 12px;font-size:16px}
+  #timeline .category:before{content:none}
+}
+@media(max-width:740px) and (min-height:501px) and (max-height:710px){
+  #work .choices{display:none}
+  #work .compact{display:block;font-size:16px}
+  #work .picker{display:flex;align-items:center;gap:8px}
+  #work .compact{min-width:0;flex:1}
+  #employers{margin:0;font-size:13px;white-space:nowrap}
+  #timeline .compact{margin:0}
+}
+@media(min-width:741px) and (min-height:501px) and (max-height:680px){
+  .ledger-head,#payments>*{padding:3px}
+  #payments small{display:inline;margin-left:5px}
+  .audit,.pipeline{padding:12px}
+  .pipeline ol{margin:10px 0}
+  .bar{margin:7px 0}
+  .verdict,samp{min-height:0}
+  .meadow{height:195px}
+  #plan{min-height:74px}
+  #plan div{padding:1px}
+  .map,.appeal-stage{max-width:42dvh}
+  #timeline .choices button{padding:6px 0}
+}
+@media(max-height:500px){
+  #timeline .choices button{padding:3px 0}
+  #timeline .picker h2{font-size:21px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
