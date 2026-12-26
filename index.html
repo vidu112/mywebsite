@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>Vidu Senanayake · Software engineer</title>
+  <meta name="description" content="Selected work by Vidu Senanayake in full-stack engineering, AI automation, mobile development and robotics.">
+  <link rel="icon" href="img/v.svg">
+  <link rel="stylesheet" href="demos.css">
+  <link rel="stylesheet" href="journey.css">
+  <script src="portrait.js" defer></script>
+  <script src="journey.js" defer></script>
+  <script src="scenes.js" defer></script>
+  <script src="pico.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" href="#home"><img src="img/v.svg" width="36" height="27" alt="">vidu.cc</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#maker">Workshop</a>
+      <a href="#contact">Contact <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </nav>
+  </header>
+  <main aria-label="Vidu’s portfolio" tabindex="-1">
+    <section id="home" aria-label="Introduction">
+      <div class="panel">
+        <div class="lead">
+          <h1>Hi, I’m Vidu<span>.</span></h1>
+          <p>I’m Vidu Senanayake, a technical lead building mobile apps, AI tools and the occasional four‑legged robot.</p>
+          <div class="actions">
+            <a class="pill" href="#work">See my work <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="text" href="https://www.linkedin.com/in/vidu-senanayake-a23b97187/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </div>
+        <button id="portrait" aria-label="Turn Vidu’s voxel avatar" title="Turn the portrait">
+          <canvas width="900" height="800" aria-hidden="true"></canvas>
+        </button>
+      </div>
+    </section>
+    <section id="work" aria-label="Selected work">
+      <div class="panel">
+        <div class="picker">
+          <h2>Selected work</h2>
+          <div class="choices" aria-label="Projects">
+            <button data-project="nudge">ProManager<small>iOS &amp; web</small></button>
+            <button data-project="kitchen">Kitchen studio<small>3D configurator</small></button>
+            <button data-project="cloud">Cloud console<small>Infrastructure</small></button>
+            <button data-project="chat">Task chatbot<small>AI assistant</small></button>
+          </div>
+        </div>
+        <div class="preview"></div>
+      </div>
+    </section>
+    <section id="timeline" aria-label="Development timeline">
+      <div class="panel">
+        <div class="picker">
+          <h2>Timeline</h2>
+          <div class="choices" aria-label="Experience">
+            <button data-project="deeba">Deeba<small>2019</small></button>
+            <button data-project="reconcile">Banking<small>2020–22</small></button>
+            <button data-project="appeals">Healthcare<small>2022–26</small></button>
+            <button data-project="qa">AI review<small>2025–26</small></button>
+            <button data-project="devops">DevOps<small>2026</small></button>
+          </div>
+        </div>
+        <div class="preview"></div>
+      </div>
+    </section>
+    <section id="maker" aria-label="Workshop">
+      <div class="panel">
+        <div class="lead">
+          <h2>On my workbench</h2>
+          <p>I built a quadruped with Arduino. Pico is my digital take on it. Tap the floor to call him over, or tap him to see a trick.</p>
+          <p>My smart room is a work in progress. I wired an ESP32 to switch my desktop on and off. Try the model here.</p>
+          <button id="greet" class="pill">Say hi to Pico</button>
+        </div>
+        <button class="computer" aria-pressed="false" aria-label="Toggle the desktop simulation">
+          <svg viewBox="0 0 480 260" role="img" aria-label="A desktop computer connected to a tiny ESP32 board">
+            <path fill="#dde5f5" d="M9 215 340 190l131 31-332 32Z"/>
+            <path fill="#495872" d="M126 175h44v24h41v9H88v-9h38z"/>
+            <path fill="#152033" d="M18 24h260v158H18z"/>
+            <path class="screen" fill="#313d51" d="M26 32h244v141H26z"/>
+            <path fill="#fafaff" class="on" d="M111 77h16l15 28-8 16zm41 0h16l-25 47h-9zm20 0h8l-25 47h-8z"/>
+            <path fill="#101c36" d="M306 37 355 9h100l-47 28v175H306Z"/>
+            <path fill="#404e67" d="M408 37 455 9v175l-47 28Z"/>
+            <path fill="#687792" d="m306 37 49-28h100l-47 28Z"/>
+            <g fill="none" stroke-width="11" stroke="#354760" class="fans"><circle cx="357" cy="91" r="29"/><circle cx="357" cy="164" r="29"/></g>
+            <path d="M334 200v33h-81" stroke="#2263de" fill="none" stroke-width="4"/>
+            <path fill="#1f8362" d="M186 216h75v26h-75Z"/><path fill="#17213c" d="M193 220h24v17h-24z"/><path fill="#ccd2e2" d="M231 218h25v19h-25z"/>
+            <path fill="#ffbd49" class="led" d="M221 221h6v6h-6z"/>
+          </svg>
+          <span>Tap to power on</span>
+        </button>
+      </div>
+    </section>
+    <section id="contact" aria-label="Contact">
+      <div class="panel">
+        <div class="lead">
+          <h2>Let’s talk<span>.</span></h2>
+          <p>I’ve led teams of up to 13 across engineering, analysis and QA. I’m interested in remote full-stack and applied AI roles.</p>
+          <a class="pill" href="https://www.linkedin.com/in/vidu-senanayake-a23b97187/">Connect on LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <div class="notes"><b>Off the clock</b><p>3D printing, electronics and gaming. My rotation includes Need for Speed, Call of Duty and Apex Legends.</p></div>
+      </div>
+    </section>
+  </main>
+  <div class="runway" title="Tap here to call Pico">
+    <button id="pico" aria-label="Greet Pico, the four-legged robot">
+      <canvas width="400" height="264" aria-hidden="true"></canvas>
+      <span id="reply" role="status">Tap me</span>
+    </button>
+  </div>
+  <footer>
+    <span class="hint">Scroll to explore <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+    <span id="position" aria-live="polite"></span>
+    <div class="arrows">
+      <button id="back" aria-label="Previous section"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button id="next" aria-label="Next section"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </footer>
+  <dialog aria-labelledby="sheet-title">
+    <form method="dialog"><button aria-label="Close">×</button></form>
+    <div id="sheet"></div>
+  </dialog>
+  <div hidden id="library">
+    <article hidden id="nudge" data-name="Nudge">
+      <div class="spread">
+        <div class="copy">
+          <span class="category">Independent project · Web &amp; iOS</span>
+          <h2>ProManager</h2>
+            <p>I built Nudge, an AI planner for iPhone and the web. Pick a request and see where the task lands.</p>
+          <div class="actions"><button class="pill run">Add to plan</button><button class="more">How it works</button></div>
+          <template>
+            <h3>From chat to a saved task</h3>
+            <p>ProManager is the project behind Nudge. It uses typed tool calls to request changes. The server validates the input, saves the task in PostgreSQL and streams an action receipt back to the client.</p>
+            <p>I built the web app with TypeScript and Next.js, and the native app in SwiftUI. This device preview uses only local examples. It never opens an account or writes a real task.</p>
+          </template>
+        </div>
+        <div class="exhibit">
+          <div class="meadow">
+            <div class="phone">
+              <b>Tomorrow</b>
+              <div id="plan"></div>
+              <label>Ask Nudge
+                <select id="request" aria-label="Choose a task">
+                  <option value="10">Record a demo at 10 am</option>
+                  <option value="14">Test the app at 2 pm</option>
+                </select>
+              </label>
+            </div>
+          </div>
+          <p class="status" role="status">Interactive mockup · Local changes only</p>
+        </div>
+      </div>
+    </article>
+    <article id="kitchen" hidden>
+      <div class="copy">
+        <span class="category">Next.js · TypeScript · Konva</span>
+        <h2>Kitchen studio</h2>
+        <p>A layout editor that turns cabinet placements and material choices into an estimated quote.</p>
+        <div class="actions"><button class="pill run">Change finish</button><button class="more">How it works</button></div>
+        <template>
+          <h3>From layout to quote</h3>
+          <p>I built a drag-and-drop cabinet planner with wall dimensions, a material picker and a 3D preview. The quote calculator uses placement widths, wood and finish multipliers, handles and installation costs.</p>
+          <p>Playwright tests cover the editor and quote API. This small illustration only previews finish changes.</p>
+        </template>
+      </div>
+      <div class="exhibit">
+        <svg class="cabinet" viewBox="0 0 450 235" aria-label="Kitchen cabinet finish preview" role="img">
+          <defs>
+            <g id="door"><path fill="currentColor" d="M0 0h85v87H0z"/><path stroke="#202739" stroke-width="4" d="M56 10h21"/></g>
+          </defs>
+          <path fill="#e6eaf2" d="M12 195 326 154 440 169 342 223 25 213Z"/>
+          <path fill="#23334b" d="M38 107H342V203H38z"/>
+          <path fill="currentColor" d="M334 107 414 67V163L334 203Z"/>
+          <path opacity=".24" d="M334 107 414 67V163L334 203Z"/>
+          <use href="#door" x="46" y="109"/><use href="#door" x="141" y="109"/><use href="#door" x="236" y="109"/>
+          <path fill="#b9c4d4" d="M30 99 112 56H420L338 99Z"/><path fill="#8391a8" d="M30 99H338V109H30Z"/>
+          <path fill="#5e7087" d="M79 92 128 66H225L176 92Z"/>
+          <path fill="none" d="M180 62V19H146V43" stroke="#354563" stroke-width="9"/>
+          <path fill="#1c2b40" d="M225 92 278 66H375L322 92Z"/>
+          <g fill="#677386"><ellipse cx="283" cy="82" rx="18" ry="6"/><ellipse cx="326" cy="75" rx="14" ry="5"/></g>
+        </svg>
+        <p class="status" role="status">Sample finish · Oak</p>
+      </div>
+    </article>
+    <article id="cloud" hidden>
+      <div class="copy">
+        <span class="category">React · Node.js · Terraform</span>
+        <h2>Cloud console</h2>
+        <p>I prototyped an AWS provisioning dashboard with hardware selection, Docker configuration and live instance logs.</p>
+        <div class="actions"><button class="pill run">Preview a plan</button><button class="more">How it works</button></div>
+        <template>
+          <h3>Infrastructure from a form</h3>
+          <p>The dashboard sends the selected machine settings to a Node.js service. A provider generates Terraform configuration, and the backend streams progress over a WebSocket subscription for that instance.</p>
+          <p>This is a prototype. The example is a local illustration and does not create or contact cloud resources.</p>
+        </template>
+      </div>
+      <div class="exhibit"><div class="console"><b>Provisioning preview</b><pre>Provider   AWS
+Runtime    Docker
+Instances  1</pre></div><p class="status" role="status">Sample configuration · No live resources</p></div>
+    </article>
+    <article id="chat" hidden>
+      <div class="copy">
+        <span class="category">React · Express · MongoDB</span>
+        <h2>Task chatbot</h2>
+        <p>I built a chat assistant that can create tasks from a conversation and confirm what was saved.</p>
+        <div class="actions"><button class="pill run">Trace the request</button><button class="more">How it works</button></div>
+        <template>
+          <h3>From a message to a saved task</h3>
+          <p>The Express backend loads conversation history from MongoDB and passes a task creation function to the model. When the model requests that function, the backend saves the task and sends the result back for confirmation.</p>
+          <p>The React frontend also has a task list for editing the result. This illustration uses a fixed example, not a live AI service.</p>
+        </template>
+      </div>
+      <div class="exhibit"><div class="conversation"><p>Remind me to check the printer at 4 pm.</p><output>Waiting for a request</output></div><p class="status" role="status">Example conversation · Local only</p></div>
+    </article>
+    <article hidden id="deeba" data-name="Deeba">
+      <div class="spread">
+        <div class="copy">
+          <span class="category">Android development</span>
+          <h2>Deeba</h2>
+          <p>Where are the trucks, and which one is free? I built native Android apps for drivers and customers, connected to a fleet dashboard.</p>
+          <div class="actions"><button class="pill run">Connect the fleet</button><button class="more">How it works</button></div>
+          <template>
+            <h3>One fleet, three views</h3>
+            <p>The driver app, customer app and dispatch dashboard served different people. Firebase connected the mobile apps with the web dashboard so dispatchers could track vehicles.</p>
+            <p>In this illustration, connecting the fleet brings three trucks online. Dispatching the idle truck assigns it a pickup without disturbing the other routes. No live locations are used.</p>
+          </template>
+        </div>
+        <div class="exhibit">
+          <div class="map">
+            <svg viewBox="0 0 560 350" role="img" aria-label="Illustrated street map showing three trucks and a pickup point">
+              <defs>
+                <pattern id="blocks" width="104" height="84" patternUnits="userSpaceOnUse">
+                  <rect width="104" height="84" fill="#fff"/>
+                  <rect width="96" height="76" rx="9" fill="#e7ebef"/>
+                  <path d="M53 0v76M0 29h53" stroke="#fff" stroke-width="3"/>
+                </pattern>
+                <g id="tree">
+                  <ellipse cx="4" cy="7" rx="9" ry="6" fill="#97c1b3"/>
+                  <circle r="10" fill="#419679"/><circle cx="-2" cy="-3" r="7.5" fill="#70bd8c"/>
+                </g>
+                <g id="depot" stroke="#8e9caf" stroke-width="1.5" stroke-linejoin="round">
+                  <path d="M-38 0v30h76V0L0-19Z" fill="#fafbff"/>
+                  <path d="M-11 30V9h22v21z" fill="#b2c2d9"/>
+                  <path d="M-42 0 0-22 42 0" stroke="#374c66" fill="none" stroke-width="5"/>
+                  <path d="M-31 11h11v10h-11zM20 11h11v10H20z" fill="#79b7e9"/>
+                </g>
+                <g id="truck">
+                  <ellipse cy="11" rx="28" ry="6" fill="#183c6829"/>
+                  <rect x="-26" y="-15" width="33" height="26" rx="3" fill="#0a53ce"/>
+                  <path d="M9-8h9l8 9v10H9z" fill="#103469"/>
+                  <path d="M13-5h4l5 6h-9z" fill="#a6daf9"/>
+                  <path d="M-20-10v15m6-15v15m6-15v15m6-15v15" stroke="#408eff" stroke-width="2"/>
+                  <g stroke="#171f31" stroke-width="4" fill="white"><circle cx="-16" cy="11" r="5"/><circle cx="16" cy="11" r="5"/></g>
+                </g>
+              </defs>
+              <rect width="560" height="350" fill="url(#blocks)"/>
+              <path d="M-30 284Q120 370 258 248T585 157" fill="none" stroke="#b2dcf4" stroke-width="45"/>
+              <path d="M166 10h129q8 0 8 8v50H166zM427 260h130v74H427z" fill="#c5e6d0"/>
+              <path d="M-10 170H564M53-10v370M364-10v370M-5 297L559 3" fill="none" stroke="white" stroke-width="17"/>
+              <use href="#tree" x="189" y="28"/><use href="#tree" x="212" y="43"/>
+              <use href="#tree" x="272" y="38"/><use href="#tree" x="456" y="290"/>
+              <use href="#tree" x="478" y="311"/><use href="#tree" x="516" y="286"/>
+              <use href="#depot" x="148" y="123"/><use href="#depot" x="474" y="211"/>
+              <path class="route" d="M54 238V170H364V68H464" stroke="#115fde" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <g class="pickup" transform="translate(464 65)">
+                <path d="M0 0Q-17-16-17-29a17 17 0 1 1 34 0Q17-16 0 0" fill="#ed6e32"/>
+                <circle cy="-29" r="6" fill="white"/>
+              </g>
+              <use class="vehicle" href="#truck" x="205" y="80"/>
+              <use class="vehicle" href="#truck" x="364" y="274"/>
+              <use id="idle" class="vehicle" href="#truck"/>
+            </svg>
+          </div>
+          <p class="status" role="status">Sample fleet · 3 vehicles offline</p>
+        </div>
+      </div>
+    </article>
+    <article hidden id="reconcile" data-name="Banking">
+      <div class="spread">
+        <div class="copy">
+          <span class="category">Financial systems</span>
+          <h2>Finding the<br> exceptions</h2>
+          <p>I built a reconciliation process that handled over a million records in one run. The useful part is knowing which ones still need a person.</p>
+          <div class="actions"><button class="pill run">Match records</button><button class="more">How it works</button></div>
+          <template>
+            <h3>The unmatched records matter</h3>
+            <p>My work involved extracting files and joining large datasets to reconcile payments. This smaller example matches unique references and compares amounts in integer cents.</p>
+            <p>A missing reference and a different amount require different follow-ups. Neither should disappear into a total. Select a flagged payment to see why it stayed open.</p>
+          </template>
+        </div>
+        <div class="exhibit">
+          <div class="ledger">
+            <div class="ledger-head"><span>Payment</span><span>Ledger</span><span>Result</span></div>
+            <div id="payments"></div>
+          </div>
+          <p class="status" role="status">Sample payments · 5 to check</p>
+        </div>
+      </div>
+    </article>
+    <article hidden id="appeals" data-name="Appeals">
+      <div class="spread">
+        <div class="copy">
+          <span class="category">Healthcare automation</span>
+          <h2>One appeal<br> at a time.</h2>
+          <p>Each appeal needs a letter and supporting records. I helped automate packet assembly so reviewers could focus on the decisions.</p>
+          <div class="actions"><button class="pill run">Bring in the bots</button><button class="more">How it works</button></div>
+          <template>
+            <h3>Parallel preparation, human review</h3>
+            <p>I led a delivery team and worked on document generation, validation and deployment. A packet had to be assembled from the right records, not just produced successfully.</p>
+            <p>Here three bots collect sample documents and return prepared packets. A person still reviews each packet. These numbers illustrate the workflow, not production speed or volume.</p>
+          </template>
+        </div>
+        <div class="exhibit">
+          <button class="appeal-stage" aria-label="Run or replay the appeals illustration">
+            <canvas width="1200" height="800" aria-hidden="true"></canvas>
+          </button>
+          <p class="status" role="status">Illustrative batch · 12 packets waiting</p>
+        </div>
+      </div>
+    </article>
+    <article hidden id="qa" data-name="AI review">
+      <div class="spread">
+        <div class="copy">
+          <span class="category">AI-assisted quality assurance</span>
+          <h2>Bad input or<br> bad code?</h2>
+          <p>I built SQL audit exports and AI-assisted workflows to help QA investigate discrepancies. Try comparing two cases with the same symptom.</p>
+          <div class="actions"><button class="pill run">Inspect evidence</button><button class="more">How it works</button></div>
+          <template>
+            <h3>Evidence before conclusions</h3>
+            <p>I designed Snowflake queries that produced audit-ready CSVs for Google Sheets. Reusable prompts helped reviewers trace unexpected results through data and code.</p>
+            <p>In this simplified example, an empty output can come from a missing input or a transformation that dropped a valid value. The suggestions here use fixed examples, not a live model. A reviewer makes the final call.</p>
+          </template>
+        </div>
+        <div class="exhibit">
+          <div class="audit">
+            <div class="tabs" aria-label="Choose an example">
+              <button aria-pressed="true">Case A</button><button aria-pressed="false">Case B</button>
+            </div>
+            <div class="evidence"><span>Source</span><strong>Hidden</strong></div>
+            <div class="evidence"><span>Export</span><strong>Blank reference</strong></div>
+            <div class="verdict">The report has a blank reference. What happened?</div>
+          </div>
+          <p class="status" role="status">Simulated investigation · No live data</p>
+        </div>
+      </div>
+    </article>
+    <article hidden id="devops" data-name="DevOps">
+      <div class="spread">
+        <div class="copy">
+          <span class="category">DevOps · Release simulator</span>
+          <h2>Ship it.<br> Prove it.</h2>
+          <p>I’ve supported production deployments on AWS EC2. Here’s how I’d test a release on a small share of traffic before switching everyone over.</p>
+          <div class="actions"><button class="pill run">Deploy v2</button><button class="more">How it works</button></div>
+          <template>
+            <h3>Two different safeguards</h3>
+            <p><b>This portfolio:</b> the included GitHub Actions workflow builds a static artifact, enforces a size budget and runs browser tests. Only a passing run uploads a downloadable release.</p>
+            <p><b>This simulation:</b> a candidate passes build and test, then receives 5% of traffic. An unhealthy candidate rolls back to the stable version. A healthy candidate is promoted. No real servers or traffic are involved.</p>
+          </template>
+        </div>
+        <div class="exhibit">
+          <div class="pipeline">
+            <div class="pipe-heading"><strong>Release v2</strong><label><input type="checkbox" id="fault" checked> Fail health check</label></div>
+            <ol><li>Build</li><li>Tests</li><li>Canary</li><li>Health</li></ol>
+            <div class="traffic"><span>v1 · 100%</span><span>v2 · 0%</span></div>
+            <div class="bar"><i></i></div>
+            <samp>v1 serving all requests</samp>
+          </div>
+          <p class="status" role="status">Simulation · Try a failed release first</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</body>
+</html>
