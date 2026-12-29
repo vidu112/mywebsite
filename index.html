@@ -4,27 +4,52 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="referrer" content="no-referrer">
-  <title>Vidu Senanayake · Full-Stack Engineer &amp; Applied AI</title>
-  <meta name="description" content="Explore Vidu Senanayake’s full-stack apps, AI-assisted QA and workflow automation demos. Get in touch about a remote engineering role or a project.">
+  <title>Vidu Senanayake · Custom Software &amp; Business Automation</title>
+  <meta name="description" content="Vidu Senanayake designs and builds custom software, connects existing systems and automates business processes end to end with AI and cloud services.">
   <link rel="canonical" href="https://www.vidu.cc/">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+  <meta property="og:site_name" content="Vidu Senanayake">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://www.vidu.cc/">
+  <meta property="og:title" content="Vidu Senanayake · Custom Software &amp; Business Automation">
+  <meta property="og:description" content="I build software around the way your business works, from the first prototype to production. Explore the demos and tell me what you want to automate.">
+  <meta property="og:image" content="https://www.vidu.cc/img/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vidu Senanayake, full-stack engineer, and his voxel avatar holding a coffee mug">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.vidu.cc/img/preview.png">
+  <meta name="twitter:image:alt" content="Vidu Senanayake, full-stack engineer, and his voxel avatar holding a coffee mug">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "url": "https://www.vidu.cc/",
+    "name": "Vidu Senanayake · Custom Software & Business Automation",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://www.vidu.cc/#website",
+      "url": "https://www.vidu.cc/",
+      "name": "Vidu Senanayake",
+      "alternateName": "vidu.cc",
+      "publisher": {"@id": "https://www.vidu.cc/#vidu"}
+    },
     "mainEntity": {
       "@type": "Person",
       "@id": "https://www.vidu.cc/#vidu",
       "name": "Vidu Senanayake",
+      "givenName": "Vidu",
+      "familyName": "Senanayake",
       "url": "https://www.vidu.cc/",
-      "jobTitle": "Technical Lead",
-      "description": "Full-stack software engineer working on applied AI, document automation and QA tools.",
-      "worksFor": {"@type": "Organization", "name": "Innobot Health"},
+      "jobTitle": "Full-Stack Software Engineer",
+      "description": "Vidu Senanayake designs and builds full-scale software systems and automates existing business processes end to end.",
+      "knowsAbout": ["Software architecture", "Full-stack development", "Applied AI", "Cloud services", "Business process automation"],
       "sameAs": ["https://www.linkedin.com/in/vidu-senanayake-a23b97187/"]
     }
   }
   </script>
-  <link rel="icon" href="img/v.svg">
   <link rel="stylesheet" href="demos.css">
   <link rel="stylesheet" href="journey.css">
   <script src="portrait.js" defer></script>
@@ -38,9 +63,9 @@
     <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
   </svg>
   <header>
-    <a class="brand" href="#home"><img src="img/v.svg" width="36" height="27" alt="">vidu.cc</a>
+    <a class="brand" href="#home" aria-label="Vidu Senanayake — vidu.cc home"><img src="img/v.svg" width="34" height="34" alt=""><span>vidu.cc</span></a>
     <nav aria-label="Sections">
-      <a href="#work">Work</a>
+      <a href="work.html">Work</a>
       <a href="#timeline">Timeline</a>
       <a href="#maker">Workshop</a>
       <a href="#contact">Contact <svg aria-hidden="true"><use href="#out"/></svg></a>
@@ -50,29 +75,33 @@
     <section id="home" aria-label="Introduction">
       <div class="panel">
         <div class="lead">
-          <h1>Hi, I’m Vidu<span>.</span></h1>
-          <p>I’m Vidu Senanayake, a technical lead at Innobot Health. I build full-stack apps, automate document checks and help QA teams trace errors with AI.</p>
+          <h1>Vidu <br>Senanayake<span>.</span></h1>
+          <h2>Your vision. Engineered end to end.</h2>
+          <p>I design and build full-scale systems, from the first prototype to production. I use AI and cloud services to automate your existing business processes end to end.</p>
           <div class="actions">
-            <a class="pill" href="#work">See my work <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="pill" href="work.html">See my work <svg aria-hidden="true"><use href="#arrow"/></svg></a>
             <a class="text" href="mailto:hello@vidu.cc">hello@vidu.cc <svg aria-hidden="true"><use href="#out"/></svg></a>
           </div>
         </div>
-        <button id="portrait" aria-label="Turn Vidu’s voxel avatar" title="Turn the portrait">
+        <button id="portrait" aria-label="Turn Vidu’s voxel avatar" title="Tap to turn and raise a mug">
           <canvas width="900" height="800" aria-hidden="true"></canvas>
         </button>
       </div>
     </section>
-    <section id="work" aria-label="Selected work">
+    <section id="work" aria-label="Product demos">
       <div class="panel">
         <div class="picker">
-          <h2>Selected work</h2>
+          <h2>Product demos</h2>
           <div class="choices" aria-label="Projects">
             <button data-project="nudge">Nudge<small>ProManager · iOS &amp; web</small></button>
             <button data-project="kitchen">Artisans Ceylon<small>Design Your Kitchen</small></button>
             <button data-project="cloud">ML/LLM Hosting Platform<small>Prototype</small></button>
             <button data-project="chat">ProManage Demo<small>Task assistant</small></button>
           </div>
-          <button id="employers" aria-haspopup="dialog">Projects by employer <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <div class="browse">
+            <a href="work.html">All projects <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <button id="employers" aria-haspopup="dialog">By employer</button>
+          </div>
         </div>
         <div class="preview"></div>
       </div>
@@ -125,13 +154,13 @@
       <div class="panel">
         <div class="lead">
           <h2>Let’s talk<span>.</span></h2>
-          <p>I’m interested in remote full-stack and applied AI roles. Hiring or planning a project? Tell me what your team is building.</p>
+          <p>What would you like to build? Tell me who it’s for and what you want to make easier. A few lines are enough.</p>
           <div class="actions">
             <a class="pill" href="mailto:hello@vidu.cc">hello@vidu.cc <svg aria-hidden="true"><use href="#out"/></svg></a>
             <a class="text" href="https://www.linkedin.com/in/vidu-senanayake-a23b97187/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
           </div>
         </div>
-        <div class="notes"><b>Looking to automate a workflow?</b><p>Start with one task your team does by hand. How often do you do it, and what takes the most time? No private data needed.</p></div>
+        <div class="notes"><b>What happens next?</b><p>I’ll help you decide what to build first and what can wait. If an existing tool would do the job, I’ll tell you.</p></div>
       </div>
     </section>
   </main>
@@ -156,7 +185,7 @@
   <template id="directory">
     <h3>Projects by employer</h3>
     <p>Choose a project to see my contribution and a sample walkthrough.</p>
-    <div class="jobs">
+    <div class="jobs" data-nosnippet>
       <h4>Innobot Health · Technical Lead</h4>
       <a href="#appeals">Appeal Packet Creation &amp; Golden Letter</a>
       <a href="#qa">AI-assisted QA audits</a>
@@ -178,14 +207,8 @@
         <div class="copy">
           <span class="category">Independent project · SwiftUI · Next.js · PostgreSQL</span>
           <h2>Nudge (ProManager)</h2>
-          <p>I built an iPhone and web planner where the AI coach can schedule a task and show exactly what changed.</p>
-          <div class="actions"><button class="pill run">Add to plan</button><button class="more">What I built</button></div>
-          <template>
-            <h3>Nudge · ProManager</h3>
-            <p><b>One planner, two clients.</b> I built the native iPhone app in SwiftUI and the web app in TypeScript and Next.js. On iOS I integrated Screen Time controls for focus sessions and HealthKit for fitness data.</p>
-            <p><b>Verifiable actions.</b> I connected the AI coach to typed tools. The server validates the request, interprets dates in the user’s time zone and saves the task in PostgreSQL. A streamed receipt shows which action succeeded.</p>
-            <p>This preview updates a sample schedule in your browser. It doesn’t access a real account.</p>
-          </template>
+          <p>I built an iPhone and web app that confirms each change with a receipt. Try adding a task to the sample schedule.</p>
+          <div class="actions"><button class="pill run">Add to plan</button><a class="more" href="work/nudge.html">Read case study</a></div>
         </div>
         <div class="exhibit">
           <div class="meadow">
@@ -209,13 +232,7 @@
         <span class="category">Next.js · TypeScript · Konva</span>
         <h2>Artisans Ceylon</h2>
         <p>I built Design Your Kitchen, a drag-and-drop editor that turns cabinet layouts and material choices into a price range.</p>
-        <div class="actions"><button class="pill run">Change finish</button><button class="more">What I built</button></div>
-        <template>
-          <h3>Artisans Ceylon · Design Your Kitchen</h3>
-          <p><b>The editor.</b> I connected four layout templates to a Konva canvas. Customers set wall dimensions, place cabinets, select materials and preview the design in 3D.</p>
-          <p><b>The estimate.</b> I calculated cabinet costs from the width of each placement, applied wood and finish multipliers, then added handles, countertops and installation. The result is a range rather than a fixed price.</p>
-          <p>I added Playwright coverage for the editor and quote API. The portfolio illustration demonstrates only the finish selector.</p>
-        </template>
+        <div class="actions"><button class="pill run">Change finish</button><a class="more" href="work/kitchen-design.html">Read case study</a></div>
       </div>
       <div class="exhibit">
         <svg class="cabinet" viewBox="0 0 450 235" aria-label="Kitchen cabinet finish preview" role="img">
@@ -241,13 +258,7 @@
         <span class="category">React · Node.js · Terraform</span>
         <h2>ML/LLM Hosting Platform</h2>
         <p>I prototyped a dashboard for choosing compute hardware, configuring Docker and watching AWS provisioning logs in real time.</p>
-        <div class="actions"><button class="pill run">Preview a plan</button><button class="more">What I built</button></div>
-        <template>
-          <h3>ML/LLM Hosting Platform</h3>
-          <p><b>Provisioning.</b> I built the React dashboard and a Node.js service that translates machine settings into Terraform configuration. The service runs initialization, planning and provisioning in a workspace for the instance.</p>
-          <p><b>Live feedback.</b> I connected the instance view to a WebSocket subscription so users could follow the logs for that machine while the job ran.</p>
-          <p>This is a prototype. The sample plan here never contacts AWS or creates resources.</p>
-        </template>
+        <div class="actions"><button class="pill run">Preview a plan</button><a class="more" href="work/model-hosting.html">Read case study</a></div>
       </div>
       <div class="exhibit"><div class="console"><b>Provisioning preview</b><pre>Provider   AWS
 Runtime    Docker
@@ -258,13 +269,7 @@ Instances  1</pre></div><p class="status" role="status">Sample configuration · 
         <span class="category">React · Express · MongoDB</span>
         <h2>ProManage Demo</h2>
         <p>I built a React chat assistant that turns a message into an editable task and confirms what it saved.</p>
-        <div class="actions"><button class="pill run">Trace the request</button><button class="more">What I built</button></div>
-        <template>
-          <h3>ProManage Demo · Task assistant</h3>
-          <p><b>Chat and tasks.</b> I built the React chat screen and a separate task list so a user could correct a deadline or edit the task without repeating the conversation.</p>
-          <p><b>Tool calling.</b> My Express backend loads the conversation from MongoDB, passes a task-creation function to the model and returns the saved record for confirmation. Unlike the native Nudge app, this project is a web prototype.</p>
-          <p>The walkthrough uses a fixed example rather than a live AI service.</p>
-        </template>
+        <div class="actions"><button class="pill run">Trace the request</button><a class="more" href="work/promanage-demo.html">Read case study</a></div>
       </div>
       <div class="exhibit"><div class="conversation"><p>Remind me to check the printer at 4 pm.</p><output>Waiting for a request</output></div><p class="status" role="status">Example conversation · Local only</p></div>
     </article>
@@ -274,13 +279,7 @@ Instances  1</pre></div><p class="status" role="status">Sample configuration · 
           <span class="category">Matrix Total Enterprise Solutions · Android development</span>
           <h2>Deeba Driver &amp; Customer</h2>
           <p>I built two native Android apps connected to a Firebase fleet dashboard, one for drivers and one for customers looking for an available truck.</p>
-          <div class="actions"><button class="pill run">Connect the fleet</button><button class="more">What I built</button></div>
-          <template>
-            <h3>Deeba · Fleet management</h3>
-            <p><b>Deeba Driver.</b> At Matrix Total Enterprise Solutions, I integrated the Android driver app with a web dashboard and Firebase so dispatchers could track vehicles across the fleet.</p>
-            <p><b>Deeba Customer.</b> I built the companion app for customers who needed a truck when the company wasn’t using it. The apps shared the same vehicle data.</p>
-            <p>In this illustration, connecting the fleet brings three trucks online. Dispatching the idle truck assigns it a pickup without disturbing the other routes. No live locations are used.</p>
-          </template>
+          <div class="actions"><button class="pill run">Connect the fleet</button><a class="more" href="work/deeba-fleet.html">Read case study</a></div>
         </div>
         <div class="exhibit">
           <div class="map">
@@ -338,13 +337,7 @@ Instances  1</pre></div><p class="status" role="status">Sample configuration · 
           <span class="category">LOLC Technologies · RPA Intern to Software Engineer</span>
           <h2>iPay Reconciliation</h2>
           <p>I automated payment matching with UiPath and data joins. One run processed more than a million records.</p>
-          <div class="actions"><button class="pill run">Match records</button><button class="more">What I built</button></div>
-          <template>
-            <h3>LOLC Technologies · Banking automation</h3>
-            <p><b>iPay Reconciliation.</b> I automated file downloads, extracted payment data and joined the datasets to apply matching rules. A single run processed over one million records.</p>
-            <p><b>Credit Card File Upload.</b> I built a workflow that extracted card files and loaded the data into Oracle through a REST API. The project was a runner-up in Banking and Finance at the 2021 SLASSCOM RPA Awards.</p>
-            <p>I also maintained more than 30 automations. The five sample payments here illustrate the difference between a missing record and an amount mismatch.</p>
-          </template>
+          <div class="actions"><button class="pill run">Match records</button><a class="more" href="work/payment-reconciliation.html">Read case study</a></div>
         </div>
         <div class="exhibit">
           <div class="ledger">
@@ -357,16 +350,10 @@ Instances  1</pre></div><p class="status" role="status">Sample configuration · 
     </article>
     <article id="reporting" hidden>
       <div class="copy">
-        <span class="category">Innobot Health · Software Engineer</span>
+        <span class="category" data-nosnippet>Innobot Health · Software Engineer</span>
         <h2>KPI Dashboard</h2>
         <p>I automated report downloads, file transfers and SQL imports so the operations team could refresh its dashboard without assembling reports by hand.</p>
-        <div class="actions"><button class="pill run">Trace a refresh</button><button class="more">What I built</button></div>
-        <template>
-          <h3>Innobot Health · Reporting</h3>
-          <p><b>KPI Dashboard.</b> I used UiPath Computer Vision to collect reports, PowerShell to transfer files and SQL to load the data. I rewrote the queries and changed how they ran to make the refresh more reliable.</p>
-          <p><b>Month-end reporting.</b> I automated recurring charge calculations using UiPath, Excel and database queries.</p>
-          <p><b>Monday.com automation.</b> I connected REST APIs, email and Excel to automate daily and monthly employee updates.</p>
-        </template>
+        <div class="actions"><button class="pill run">Trace a refresh</button><a class="more" href="work/reporting.html">Read case study</a></div>
       </div>
       <div class="exhibit">
         <ol class="stages"><li>Collect reports <small>UiPath</small></li><li>Transfer files <small>PowerShell</small></li><li>Refresh dashboard <small>SQL</small></li></ol>
@@ -378,13 +365,7 @@ Instances  1</pre></div><p class="status" role="status">Sample configuration · 
         <span class="category">BotMedFusion · Senior Software Engineer</span>
         <h2>Data Extraction and Eligibility</h2>
         <p>I built a UiPath workflow that read incoming reports, checked eligibility across six portals in parallel and passed the results to billing.</p>
-        <div class="actions"><button class="pill run">Trace the workflow</button><button class="more">What I built</button></div>
-        <template>
-          <h3>BotMedFusion · Eligibility checks</h3>
-          <p><b>Data Extraction and Eligibility.</b> I adapted UiPath’s REFramework to process downloaded reports, check eligibility through six portals and support billing. A second workflow used four portals for eligibility and posting.</p>
-          <p><b>Sub Project Framework.</b> I built reusable components for different portals, deployed PostgreSQL schemas for development, testing and production, and built Grafana dashboards to monitor runs.</p>
-          <p>I worked directly with the client on requirements and production support. This walkthrough uses no patient or client data.</p>
-        </template>
+        <div class="actions"><button class="pill run">Trace the workflow</button><a class="more" href="work/eligibility-checks.html">Read case study</a></div>
       </div>
       <div class="exhibit">
         <ol class="stages"><li>Extract report rows <small>UiPath</small></li><li>Check eligibility <small>6 portals</small></li><li>Prepare billing data <small>Handoff</small></li></ol>
@@ -394,16 +375,10 @@ Instances  1</pre></div><p class="status" role="status">Sample configuration · 
     <article hidden id="appeals" data-name="Appeals">
       <div class="spread">
         <div class="copy">
-          <span class="category">Innobot Health · Technical Lead</span>
+          <span class="category" data-nosnippet>Innobot Health · Technical Lead</span>
           <h2>Appeal Packet Creation</h2>
           <p>I led the team assembling appeal packets and built the Golden Letter validator to check document templates before use.</p>
-          <div class="actions"><button class="pill run">Bring in the bots</button><button class="more">What I built</button></div>
-          <template>
-            <h3>Innobot Health · Appeal Packet Creation</h3>
-            <p><b>Golden Letter.</b> I built a Python validator to check the fields in letter templates. I also worked on the document generation stages that combined a letter with its supporting records.</p>
-            <p><b>Team delivery.</b> I returned to Innobot Health as a Senior Software Engineer and led two developers and one QA engineer from the start. I continued writing code, reviewing changes and supporting releases.</p>
-            <p>Here three bots collect sample documents and return prepared packets. A person still reviews each packet. These numbers illustrate the workflow, not production speed or volume.</p>
-          </template>
+          <div class="actions"><button class="pill run">Bring in the bots</button><a class="more" href="work/appeal-packets.html">Read case study</a></div>
         </div>
         <div class="exhibit">
           <button class="appeal-stage" aria-label="Run or replay the appeals illustration">
@@ -416,16 +391,10 @@ Instances  1</pre></div><p class="status" role="status">Sample configuration · 
     <article hidden id="qa" data-name="AI review">
       <div class="spread">
         <div class="copy">
-          <span class="category">Innobot Health · Technical Lead</span>
+          <span class="category" data-nosnippet>Innobot Health · Technical Lead</span>
           <h2>AI-assisted QA audits</h2>
           <p>I wrote Snowflake queries and reusable AI prompts to help reviewers distinguish missing source data from defects in an automation.</p>
-          <div class="actions"><button class="pill run">Inspect evidence</button><button class="more">What I built</button></div>
-          <template>
-            <h3>Innobot Health · QA investigations</h3>
-            <p><b>Audit preparation.</b> I designed a Google Sheets audit template and wrote Snowflake queries so exported CSVs fit the sheet without manual reformatting.</p>
-            <p><b>Investigation.</b> I wrote prompts that guided an AI assistant through the records and relevant code, helping QA decide whether to ask for corrected data or escalate a defect.</p>
-            <p>In this simplified example, an empty output can come from a missing input or a transformation that dropped a valid value. The suggestions here use fixed examples, not a live model. A reviewer makes the final call.</p>
-          </template>
+          <div class="actions"><button class="pill run">Inspect evidence</button><a class="more" href="work/qa-audits.html">Read case study</a></div>
         </div>
         <div class="exhibit">
           <div class="audit">
@@ -443,16 +412,10 @@ Instances  1</pre></div><p class="status" role="status">Sample configuration · 
     <article hidden id="devops" data-name="DevOps">
       <div class="spread">
         <div class="copy">
-          <span class="category">Innobot Health · Technical Lead</span>
+          <span class="category" data-nosnippet>Innobot Health · Technical Lead</span>
           <h2>AWS EC2 deployments</h2>
           <p>I deployed appeal automation workers on EC2. This separate simulation shows how I’d test a new version and roll it back if its health check failed.</p>
-          <div class="actions"><button class="pill run">Deploy v2</button><button class="more">What I built</button></div>
-          <template>
-            <h3>Innobot Health · Deployment and support</h3>
-            <p><b>Appeal Packet Creation.</b> I set up Python automation workers on EC2, resolved environment issues and checked processing results with QA after deployment.</p>
-            <p><b>Release engineering example.</b> I built the simulator below for this portfolio. It illustrates a canary rollout, not the employer’s production infrastructure.</p>
-            <p><b>This simulation:</b> a candidate passes build and test, then receives 5% of traffic. An unhealthy candidate rolls back to the stable version. A healthy candidate is promoted. No real servers or traffic are involved.</p>
-          </template>
+          <div class="actions"><button class="pill run">Deploy v2</button><a class="more" href="work/ec2-deployment.html">Read case study</a></div>
         </div>
         <div class="exhibit">
           <div class="pipeline">

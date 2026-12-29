@@ -11,11 +11,16 @@
 
   // Move each self-contained demo into the appropriate work or timeline view.
   // Switching views keeps the local state of each example.
-  function changed(){
+  function currentId(){
     const page=sections[active];
-    if(!page)return;
-    const id=page.querySelector("article:not([hidden])")?.id||page.id;
-    rail.dispatchEvent(new CustomEvent("stopchange",{detail:id}));
+    return page?.querySelector("article:not([hidden])")?.id||page?.id;
+  }
+  function syncHash(){
+    const id=currentId();
+    if(id&&location.protocol!=="file:"&&location.hash!==`#${id}`)history.replaceState(null,"",`#${id}`);
+  }
+  function changed(){
+    if(active>=0)rail.dispatchEvent(new CustomEvent("stopchange",{detail:currentId()}));
   }
   function choose(button) {
     const picker=button.parentElement;
@@ -33,6 +38,7 @@
         {duration:320,easing:"cubic-bezier(.22,1,.36,1)"}
       );
     }
+    if(sections[active]?.contains(button))syncHash();
     changed();
   }
   function showDetails(template){
@@ -62,7 +68,6 @@
     demo.querySelector(".category").dataset.period=button.querySelector("small").textContent;
     button.setAttribute("aria-controls",demo.id);
     button.onclick=()=>choose(button);
-    demo.querySelector(".more").onclick=()=>showDetails(demo.querySelector("template"));
   }
   for(const button of document.querySelectorAll(".choices button:first-child"))choose(button);
   dialog.addEventListener("click",e=>{
@@ -100,8 +105,7 @@
       if(wheelTimer)return;
       requested=null;
       rail.style.scrollSnapType="";
-      const id=sections[active].id;
-      if(location.protocol!=="file:"&&location.hash!==`#${id}`)history.replaceState(null,"",`#${id}`);
+      syncHash();
     },150);
   },{passive:true});
   function go(i,instant=false){
